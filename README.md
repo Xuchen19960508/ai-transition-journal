@@ -68,6 +68,7 @@
 ## 学习约定
 
 - 每周投入 12–15 小时；每周至少 3 次有意义的 commit（如 `w01: add word frequency script`），不要只写 `update`。
+- **计划更新即提交**：每次更新学习计划、周计划、课程清单或检查表后，当次就执行 `git add` → `git commit` → `git push origin main`，并附上 commit hash；不要留到周末批量提交。
 - 每周日更新本周笔记和本 README 顶部的“当前阶段”；检查日可打 tag（如 `c1`）。
 - 不提交 `.env`、API key、公司数据；`.env.example` 只放变量名。
 - AI 是副驾驶，不是代考：先手写最小实现，再对照 AI 结果；每一行代码都要能解释。
