@@ -1,0 +1,4 @@
+RAG systems retrieve relevant context before generating an answer.
+A good evaluation dataset matters more than a fancy prompt.
+Retrieval quality, grounded answers, and evaluation are the core of a reliable RAG application.
+An answer without evidence is not a reliable answer.

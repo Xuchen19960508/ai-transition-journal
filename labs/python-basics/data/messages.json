@@ -1,0 +1,34 @@
+[
+  {
+    "role": "system",
+    "content": "你是一个简洁的学习助手。"
+  },
+  {
+    "role": "user",
+    "content": "Python 的 list 和 dict 有什么区别？"
+  },
+  {
+    "role": "assistant",
+    "content": "list 按顺序存值；dict 按键存值。"
+  },
+  {
+    "role": "user",
+    "content": "什么时候用 dict？"
+  },
+  {
+    "role": "assistant",
+    "content": "需要按名字或 ID 快速查值时。"
+  },
+  {
+    "role": "user",
+    "content": "能举个例子吗？"
+  },
+  {
+    "role": "assistant",
+    "content": "比如按学生 ID 查成绩。"
+  },
+  {
+    "role": "system",
+    "content": "回答控制在两句内。"
+  }
+]
