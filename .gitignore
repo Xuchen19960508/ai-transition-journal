@@ -24,3 +24,7 @@ venv/
 dist/
 build/
 *.egg-info/
+
+# W1 exercise runtime output
+labs/python-basics/data/notes.json
+labs/python-basics/data/summary.json
