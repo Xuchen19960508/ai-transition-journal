@@ -39,6 +39,17 @@ python main.py
 5. 处理非 2xx（401/403/400 不重试，429/5xx/网络错误按上限退避重试）、超时、Ctrl+C。
 6. 记录 `usage`；填写 `../../notes/w02.md` 的请求记录与失败尝试。
 
+## 完整参考实现
+
+写完自己的版本后再对照：[`main_example.py`](main_example.py)。它不使用 OpenAI SDK，包含流式 SSE 解析、多轮 messages、`/exit` 与 `/clear`、Ctrl+C 优雅退出、缺 key / 401 / 超时 / 断网的可读错误、429+5xx 的最多 3 次退避重试，以及 `usage` 打印。
+
+```bash
+cd labs/lab-0-llm-cli
+python main_example.py
+```
+
+使用同一份 `.env`；已用本地 mock SSE 服务验证流式输出、多轮历史、usage、401、429 重试和缺少 key 的提示。
+
 ## 最终完成时请补充到本 README
 
 - 2 个失败尝试：现象 → 原因 → 修复
